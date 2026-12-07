@@ -1,0 +1,7 @@
+<Layouts.app flash={@flash}>
+  <.header>
+    New User
+  </.header>
+
+  <.user_form changeset={@changeset} action={~p"/users"} submit_label="Create User" />
+</Layouts.app>

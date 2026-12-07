@@ -1,0 +1,22 @@
+<Layouts.app flash={@flash}>
+  <.header>
+    User {@user.id}
+    <:subtitle>Registro de usuário armazenado no banco.</:subtitle>
+    <:actions>
+      <.button navigate={~p"/users"}>
+        <.icon name="hero-arrow-left" />
+      </.button>
+      <.button variant="primary" navigate={~p"/users/#{@user}/edit"}>
+        <.icon name="hero-pencil-square" /> Edit user
+      </.button>
+      <.button href={~p"/users/#{@user}"} method="delete" data-confirm="Are you sure?">
+        <.icon name="hero-trash" /> Delete
+      </.button>
+    </:actions>
+  </.header>
+
+  <.list>
+    <:item title="Name">{@user.name}</:item>
+    <:item title="Username">{@user.username}</:item>
+  </.list>
+</Layouts.app>
