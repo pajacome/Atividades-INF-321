@@ -1,0 +1,9 @@
+<Layouts.app flash={@flash} current_user={@current_user}>
+  <.header>Login</.header>
+
+  <.form :let={f} for={to_form(%{}, as: :session)} action={~p"/sessions"}>
+    <.input field={f[:username]} type="text" label="Username" placeholder="Username" />
+    <.input field={f[:password]} type="password" label="Password" placeholder="Password" />
+    <.button variant="primary">Log in</.button>
+  </.form>
+</Layouts.app>
